@@ -1,3 +1,5 @@
+Download **SyncFolders-0.2.4.dmg** to your install as an application on your Mac. Supports Apple Silicon only. 
+
 # syncfolders
 SyncFolders is a backup / recovery application for macOS, Apple Silicon only. You simply select the folder(s) to backup and the destination, then schedule the frequency and backup type.
 
